@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ข้อมูลพนักงาน</title>
+    <link rel="stylesheet" href="employee.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>ข้อมูลพนักงาน</h1>
+
+        <!-- ฟอร์มเพิ่ม/แก้ไข -->
+        <form id="employee-form">
+            <input type="hidden" id="employee-id">
+
+            <input type="text" id="name" placeholder="ชื่อพนักงาน" required>
+            <input type="text" id="position" placeholder="ตำแหน่ง" required>
+            <input type="email" id="email" placeholder="อีเมล" required>
+            <input type="text" id="address" placeholder="ที่อยู่" required>
+            <input type="date" id="start-date" placeholder="วันที่เริ่มงาน" required>
+            <input type="text" id="supervisor" placeholder="ชื่อหัวหน้างาน" required>
+            <input type="tel" id="phone" placeholder="เบอร์โทร" required>
+            <input type="number" id="salary" placeholder="เงินเดือน" required>
+            <input type="date" id="end-date" placeholder="วันที่สิ้นสุดการทำงาน">
+
+            <button type="submit">บันทึกข้อมูล</button>
+        </form>
+
+
+        <!-- ตารางแสดงข้อมูล -->
+        <table>
+            <thead>
+                <tr>
+                    <th>ชื่อ</th>
+                    <th>ตำแหน่ง</th>
+                    <th>อีเมล</th>
+                    <th>ที่อยู่</th>
+                    <th>วันที่เริ่มงาน</th>
+                    <th>ชื่อหัวหน้างาน</th>
+                    <th>เบอร์โทร</th>
+                    <th>เงินเดือน</th>
+                    <th>วันที่สิ้นสุดการทำงาน</th>
+                    <th>การจัดการ</th>
+                </tr>
+            </thead>
+            <tbody id="employee-list">
+                <!-- ข้อมูลจะถูกแสดงที่นี่ -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="employee.js"></script>
+</body>
+
+</html>

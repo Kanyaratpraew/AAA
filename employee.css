@@ -1,0 +1,143 @@
+/* ฟอนต์และพื้นหลัง */
+
+body {
+    font-family: 'Prompt', sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+
+/* กล่องหลัก */
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background-color: #fff;
+    padding: 32px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+/* หัวเรื่อง */
+
+h1 {
+    text-align: center;
+    color: #0a63b2;
+    margin-bottom: 24px;
+}
+
+
+/* ฟอร์ม */
+
+form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+form input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+form input:focus {
+    border-color: #818283;
+    outline: none;
+}
+
+
+/* ปุ่มบันทึก */
+
+form button {
+    grid-column: auto;
+    /* หรือเอาออกเลยถ้าไม่จำเป็น */
+    padding: 6px 16px;
+    /* ปรับขนาด padding ด้านข้าง */
+    background-color: #0dd768;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: fit-content;
+    /* ให้ขนาดพอดีกับข้อความ */
+    max-width: 200px;
+    /* จำกัดความกว้างสูงสุด */
+}
+
+form button:hover {
+    background-color: #cedbe4;
+}
+
+
+/* ตาราง */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+thead {
+    background-color: #c6c6c6;
+    color: rgb(40, 42, 40);
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #8f928f;
+    text-align: center;
+}
+
+tbody tr:hover {
+    background-color: #d50a0a;
+}
+
+
+/* ปุ่มจัดการ */
+
+td button {
+    padding: 6px 12px;
+    margin: 0 4px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+
+/* ปุ่มแก้ไข */
+
+.edit-btn {
+    background-color: #0a63b2;
+    /* น้ำเงินเข้ม */
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.edit-btn:hover {
+    background-color: #084a8c;
+}
+
+
+/* ปุ่มลบ */
+
+.delete-btn {
+    background-color: #e53935;
+    /* แดงสด */
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.delete-btn:hover {
+    background-color: #c62828;
+}
